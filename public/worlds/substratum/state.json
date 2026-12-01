@@ -1,8 +1,8 @@
 {
   "worldId": "substratum",
   "phase": "genesis",
-  "cycle": 3374,
-  "breathCounterCycles": 3374,
-  "lastTickAt": "2026-11-30T16:27:54.808Z",
+  "cycle": 3375,
+  "breathCounterCycles": 3375,
+  "lastTickAt": "2026-12-01T07:24:08.879Z",
   "notes": "Genesis state initialized."
 }
